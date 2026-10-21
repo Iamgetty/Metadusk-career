@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registration | Deu Kleinz Technologies</title>
+<meta name="description" content="Register as a technician with Deu Kleinz Technologies.">
+<meta name="theme-color" content="#08060A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body data-page="Register">
+<div class="glow" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="top-in">
+<a class="brand" href="index.html" aria-label="Deu Kleinz Technologies, home"><img src="assets/logo.png" alt="" width="34" height="34"><span>Deu Kleinz</span></a>
+<nav class="nav" id="nav" aria-label="Main"><a href="services.html">Services</a><a href="pharmacore.html">PharmaCore Ecosystem</a><a href="https://deukleinz-blog.netlify.app" target="_blank" rel="noopener">Blog</a><a href="contact.html">Contact</a><a href="testimonials.html">Testimonial</a><a href="about.html">About Us</a><a class="cta" href="register.html" aria-current="page">Register Here</a></nav>
+<button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</div></header>
+<main id="main">
+<section class="rg"><div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="wrap rg-grid">
+<aside class="rg-side">
+<a class="backlink" href="register.html">&larr; Back</a>
+<p class="kicker">Technician network</p>
+<h1 class="h1">Get matched to real tech jobs.</h1>
+<p class="lede">Tell us what you do best. We match verified technicians to installation gigs across Nigeria.</p>
+<ol class="steps" id="rgSteps" aria-label="Registration progress">
+<li class="on" data-s="0"><b>1</b><span>About you<small>Contact &amp; location</small></span></li>
+<li data-s="1"><b>2</b><span>Skills<small>What you install &amp; fix</small></span></li>
+<li data-s="2"><b>3</b><span>Availability<small>Field work &amp; travel</small></span></li>
+<li data-s="3"><b>4</b><span>Verification<small>ID &amp; documents</small></span></li>
+</ol>
+<ul class="mini"><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Takes about 5 minutes</li><li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg> Documents are used for verification only</li></ul>
+</aside>
+
+<div class="rg-card" id="rgCard">
+<div class="bar" aria-hidden="true"><i id="rgBar"></i></div>
+<form id="regForm" novalidate autocomplete="on">
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+<div class="pane on" data-s="0">
+<h2 class="lg2"><span class="pl">Step 1 of 4</span>About you</h2>
+<div class="fld"><input id="r-name" name="fullName" type="text" placeholder=" " autocomplete="name" required><label for="r-name">Full name *</label></div>
+<div class="two">
+<div class="fld"><input id="r-phone" name="phone" type="tel" inputmode="tel" placeholder=" " autocomplete="tel" required><label for="r-phone">Phone number *</label></div>
+<div class="fld"><input id="r-wa" name="whatsapp" type="tel" inputmode="tel" placeholder=" " required><label for="r-wa">WhatsApp number *</label></div>
+</div>
+<label class="tick"><input type="checkbox" id="r-same"><span class="box"></span>My WhatsApp is the same as my phone number</label>
+<div class="fld"><input id="r-email" name="email" type="email" placeholder=" " autocomplete="email" required><label for="r-email">Email address *</label></div>
+<div class="two">
+<div class="fld sel"><select id="r-state" name="state" required><option value="">Select your state</option></select><label for="r-state">Location / State *</label></div>
+<div class="fld"><input id="r-city" name="city" type="text" placeholder=" " autocomplete="address-level2"><label for="r-city">City / area (optional)</label></div>
+</div>
+<div class="grp" role="radiogroup" aria-labelledby="g-contact"><span class="gl" id="g-contact">Best way to reach you</span>
+<div class="pills">
+<label class="pill"><input type="radio" name="contactPref" value="WhatsApp" checked><span>WhatsApp</span></label>
+<label class="pill"><input type="radio" name="contactPref" value="Phone call"><span>Phone call</span></label>
+<label class="pill"><input type="radio" name="contactPref" value="Email"><span>Email</span></label>
+</div></div>
+</div>
+
+<div class="pane" data-s="1">
+<h2 class="lg2"><span class="pl">Step 2 of 4</span>Your skills</h2>
+<div class="grp" data-req="skills" role="group" aria-labelledby="g-skill"><span class="gl" id="g-skill">Skill category * <small>Select all that apply</small></span>
+<div class="cards">
+<label class="card"><input type="checkbox" name="skills" value="Network Installation"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/></svg>Network Installation</span></label>
+<label class="card"><input type="checkbox" name="skills" value="Smart Door Installation"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="15" cy="12" r="1"/><path d="M9 8h2"/></svg>Smart Door Installation</span></label>
+<label class="card"><input type="checkbox" name="skills" value="CCTV Installation"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l12-3 2 6-12 3z"/><path d="M17 8l4-1M9 14v4M6 20h6"/></svg>CCTV Installation</span></label>
+<label class="card"><input type="checkbox" name="skills" value="Computer Setup &amp; Installation"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>Computer Setup &amp; Installation</span></label>
+<label class="card"><input type="checkbox" name="skills" value="Other" id="r-skill-other"><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Other</span></label>
+</div>
+<div class="fld reveal" id="r-skill-other-wrap"><input id="r-skill-other-t" name="skillOther" type="text" placeholder=" "><label for="r-skill-other-t">Tell us your other skill</label></div>
+</div>
+
+<div class="grp" role="radiogroup" data-req="exp" aria-labelledby="g-exp"><span class="gl" id="g-exp">Years of experience *</span>
+<div class="pills">
+<label class="pill"><input type="radio" name="experience" value="Under 1 year"><span>Under 1</span></label>
+<label class="pill"><input type="radio" name="experience" value="1 year"><span>1</span></label>
+<label class="pill"><input type="radio" name="experience" value="2 years"><span>2</span></label>
+<label class="pill"><input type="radio" name="experience" value="3 years"><span>3</span></label>
+<label class="pill"><input type="radio" name="experience" value="4 years"><span>4</span></label>
+<label class="pill"><input type="radio" name="experience" value="5 years &amp; above"><span>5 &amp; above</span></label>
+</div></div>
+
+<div class="grp" role="group" aria-labelledby="g-tools"><span class="gl" id="g-tools">Tools you own <small>Optional</small></span>
+<div class="pills">
+<label class="pill"><input type="checkbox" name="tools" value="Drill"><span>Drill</span></label>
+<label class="pill"><input type="checkbox" name="tools" value="Crimping kit"><span>Crimping kit</span></label>
+<label class="pill"><input type="checkbox" name="tools" value="Cable tester"><span>Cable tester</span></label>
+<label class="pill"><input type="checkbox" name="tools" value="Multimeter"><span>Multimeter</span></label>
+<label class="pill"><input type="checkbox" name="tools" value="Ladder"><span>Ladder</span></label>
+<label class="pill"><input type="checkbox" name="tools" value="Laptop"><span>Laptop</span></label>
+</div></div>
+
+<div class="fld"><textarea id="r-cert" name="certs" rows="2" placeholder=" "></textarea><label for="r-cert">Certifications or training (optional)</label></div>
+<div class="fld"><textarea id="r-bio" name="bio" rows="3" maxlength="600" placeholder=" "></textarea><label for="r-bio">Briefly describe your best past job (optional)</label></div>
+
+<div class="grp"><span class="gl">Upload work samples <small>Optional</small></span>
+<div class="drop" data-key="samples" data-max="10" data-mb="10" data-accept="image/*,video/*,.pdf">
+<input type="file" id="f-samples" multiple accept="image/*,video/*,.pdf" aria-label="Upload work samples">
+<label for="f-samples" class="dz"><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg><b>Add files</b><small>Up to 10 files. Max 10 MB each. Photos, video or PDF.</small></label>
+<ul class="files"></ul><p class="derr" role="alert"></p></div></div>
+</div>
+
+<div class="pane" data-s="2">
+<h2 class="lg2"><span class="pl">Step 3 of 4</span>Availability</h2>
+<div class="grp" role="radiogroup" data-req="field" aria-labelledby="g-field"><span class="gl" id="g-field">Available for field work? *</span>
+<div class="pills">
+<label class="pill"><input type="radio" name="fieldWork" value="Yes"><span>Yes</span></label>
+<label class="pill"><input type="radio" name="fieldWork" value="No"><span>No</span></label>
+<label class="pill"><input type="radio" name="fieldWork" value="Other" id="r-field-other"><span>Other</span></label>
+</div>
+<div class="fld reveal" id="r-field-other-wrap"><input id="r-field-other-t" name="fieldOther" type="text" placeholder=" "><label for="r-field-other-t">Please explain</label></div>
+</div>
+
+<div class="grp" role="radiogroup" data-req="start" aria-labelledby="g-start"><span class="gl" id="g-start">When can you start? *</span>
+<div class="pills">
+<label class="pill"><input type="radio" name="start" value="Immediately"><span>Immediately</span></label>
+<label class="pill"><input type="radio" name="start" value="Within a week"><span>Within a week</span></label>
+<label class="pill"><input type="radio" name="start" value="Within a month"><span>Within a month</span></label>
+</div></div>
+
+<div class="grp" role="group" data-req="worktype" aria-labelledby="g-wt"><span class="gl" id="g-wt">Type of work you want * <small>Select all that apply</small></span>
+<div class="pills">
+<label class="pill"><input type="checkbox" name="workType" value="One-off gigs"><span>One-off gigs</span></label>
+<label class="pill"><input type="checkbox" name="workType" value="Part-time"><span>Part-time</span></label>
+<label class="pill"><input type="checkbox" name="workType" value="Full-time"><span>Full-time</span></label>
+<label class="pill"><input type="checkbox" name="workType" value="Contract"><span>Contract</span></label>
+</div></div>
+
+<div class="two">
+<div class="grp" role="radiogroup" data-req="transport" aria-labelledby="g-tr"><span class="gl" id="g-tr">Own transport? *</span>
+<div class="pills"><label class="pill"><input type="radio" name="transport" value="Yes"><span>Yes</span></label><label class="pill"><input type="radio" name="transport" value="No"><span>No</span></label></div></div>
+<div class="grp" role="radiogroup" data-req="travel" aria-labelledby="g-tv"><span class="gl" id="g-tv">Travel to other states? *</span>
+<div class="pills"><label class="pill"><input type="radio" name="travel" value="Yes"><span>Yes</span></label><label class="pill"><input type="radio" name="travel" value="No"><span>No</span></label></div></div>
+</div>
+</div>
+
+<div class="pane" data-s="3">
+<h2 class="lg2"><span class="pl">Step 4 of 4</span>Verification</h2>
+<div class="fld sel"><select id="r-idtype" name="idType" required><option value="">Select ID type</option><option>National ID (NIN slip or card)</option><option>Voter's card</option><option>Driver's licence</option><option>International passport</option><option>Other government ID</option></select><label for="r-idtype">Means of identification *</label></div>
+<div class="grp" data-req="idfile"><span class="gl">Upload your ID * <small>1 file, max 10 MB</small></span>
+<div class="drop" data-key="id" data-max="1" data-mb="10" data-accept="image/*,.pdf">
+<input type="file" id="f-id" accept="image/*,.pdf" aria-label="Upload means of identification">
+<label for="f-id" class="dz"><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M14 10h4M14 14h4M6 16c.6-1.5 1.8-2 3-2s2.4.5 3 2"/></svg><b>Add file</b><small>Photo or PDF of your ID.</small></label>
+<ul class="files"></ul><p class="derr" role="alert"></p></div></div>
+
+<div class="grp"><span class="gl">Additional documents <small>Optional: CV, passport photo, certificates</small></span>
+<div class="drop" data-key="docs" data-max="10" data-mb="10" data-accept="image/*,.pdf,.doc,.docx">
+<input type="file" id="f-docs" multiple accept="image/*,.pdf,.doc,.docx" aria-label="Upload additional documents">
+<label for="f-docs" class="dz"><svg class="ic big" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg><b>Add files</b><small>Up to 10 files. Max 10 MB each.</small></label>
+<ul class="files"></ul><p class="derr" role="alert"></p></div></div>
+
+<div class="fld"><input id="r-port" name="portfolio" type="url" placeholder=" " inputmode="url"><label for="r-port">Portfolio link (optional)</label></div>
+
+<div class="two">
+<div class="fld"><input id="r-ecn" name="emergencyName" type="text" placeholder=" " autocomplete="off" required><label for="r-ecn">Emergency contact name *</label></div>
+<div class="fld"><input id="r-ecp" name="emergencyPhone" type="tel" inputmode="tel" placeholder=" " autocomplete="off" required><label for="r-ecp">Emergency contact phone *</label></div>
+</div>
+<div class="fld sel"><select id="r-hear" name="hear"><option value="">Select one</option><option>Friend or colleague</option><option>WhatsApp</option><option>Instagram or Facebook</option><option>X (Twitter)</option><option>Google search</option><option>Our blog</option><option>Other</option></select><label for="r-hear">How did you hear about us? (optional)</label></div>
+
+<label class="tick" id="r-consent-l"><input type="checkbox" id="r-consent" name="consent" required><span class="box"></span><span>I confirm my details are true, and I agree to the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>. I understand my ID may be checked before I am matched to jobs. *</span></label>
+</div>
+
+<p class="note" id="rgNote" role="status" aria-live="polite"></p>
+<div class="nav2">
+<button type="button" class="btn ghost" id="rgBack" hidden><span>Back</span></button>
+<button type="button" class="btn solid" id="rgNext"><span>Continue</span></button>
+<button type="submit" class="btn solid" id="rgSubmit" hidden><span>Submit registration</span></button>
+</div>
+</form>
+
+<div class="done" id="rgDone" hidden>
+<div class="seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
+<h2 class="h2">You are registered.</h2>
+<p class="lede">Thanks, <b id="rgDoneName"></b>. Our team will review your details and contact you on <b id="rgDonePref"></b> within a few days.</p>
+<p class="refcode">Reference <b id="rgRef"></b></p>
+<a class="btn ghost" href="index.html"><span>Back to home</span></a>
+</div>
+</div>
+</div></section>
+
+</main><footer class="foot"><div class="wrap">
+<div class="foot-top"><div class="foot-brand"><a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="30" height="30"><span>Deu Kleinz</span></a>
+<p>Tech services and gig opportunities across Nigeria.</p><div class="soc" aria-label="Social media"><a href="https://www.instagram.com/deukleinztechnologies" target="_blank" rel="noopener" aria-label="Deu Kleinz on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/alheri-network-france" target="_blank" rel="noopener" aria-label="Deu Kleinz on LinkedIn"><svg class="f" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.2a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2zM3.2 9h3.6v11.8H3.2zM9.2 9h3.4v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.6v6.5h-3.6v-5.8c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3v5.9H9.2z"/></svg></a><a href="https://wa.me/deukleinz" target="_blank" rel="noopener" aria-label="Chat with Deu Kleinz on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8.2 8.2 0 0 1-12.3 7.1L3.5 20l1.3-4A8.2 8.2 0 1 1 20 11.6z"/><path d="M9 8.3c.3 2.6 3.2 5.5 5.9 5.9l1.3-1.2-2-1.1-.9.8c-.9-.4-1.8-1.2-2.2-2.1l.8-.9-1.1-2z"/></svg></a></div></div><div class="cols"><div><h4>Company</h4><a href="index.html">Home</a><a href="services.html">Services</a><a href="pharmacore.html">PharmaCore Ecosystem</a><a href="https://deukleinz-blog.netlify.app" target="_blank" rel="noopener">Blog</a><a href="about.html">About</a></div><div><h4>Support</h4><a href="contact.html">Contact</a><a href="contact.html">FAQ</a><a href="contact.html">Help Center</a></div><div><h4>Gigs</h4><a href="register.html">Browse Jobs</a><a href="register.html">Post a Job</a><a href="register.html">Daily Matches</a></div><div><h4>Legal</h4><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="cookies.html">Cookies</a></div></div></div>
+<div class="foot-bot"><p>© 2024–2026 Deu Kleinz Technologies. All Rights Reserved.</p><a class="totop" href="#main" aria-label="Back to top">Back to top</a></div>
+</div></footer><div class="lb" id="lb" hidden><button aria-label="Close image">×</button><img alt=""></div><script src="script.js" defer></script></body></html>
