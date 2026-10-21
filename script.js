@@ -323,7 +323,7 @@ if (/[?&]dev\b/.test(location.search)) document.body.classList.add('dev');
 (function () {
   var URL_ = CONFIG.agentUrl; if (!URL_) return;
   var s = document.createElement('script');
-  s.src = URL_.replace(/\/+$/, '') + '/widget.js';
+  s.src = URL_.replace(/\/+$/, '') + '/widget.js?v=3';
   s.defer = true;
   document.body.appendChild(s);
 })();
