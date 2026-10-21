@@ -319,28 +319,13 @@ if (/[?&]dev\b/.test(location.search)) document.body.classList.add('dev');
   });
 })();
 
-/* ---- AI assistant: a chat button on every page ---- */
+/* ---- AI assistant: load the chat widget from the agent server ---- */
 (function () {
   var URL_ = CONFIG.agentUrl; if (!URL_) return;
-  var fab = document.createElement('button'); fab.className = 'ai-fab'; fab.type = 'button'; fab.setAttribute('aria-expanded', 'false'); fab.setAttribute('aria-controls', 'ai');
-  fab.innerHTML = '<img src="assets/logo.png" alt="" width="28" height="28"><span>Chat with us</span>';
-  var box = document.createElement('section'); box.className = 'ai'; box.id = 'ai'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Deu Kleinz assistant');
-  box.innerHTML = '<div class="ai-h"><b>Deu Kleinz assistant</b><button type="button" aria-label="Close assistant">×</button></div>' +
-    '<div class="ai-body"><div class="ai-load" id="aiLoad"><i></i><p>Waking the assistant. The first reply can take up to a minute.</p></div><iframe id="aiFrame" title="Deu Kleinz assistant" allow="clipboard-write" referrerpolicy="no-referrer"></iframe></div>';
-  document.body.appendChild(fab); document.body.appendChild(box);
-  var frame = $('#aiFrame'), load = $('#aiLoad'), started = false;
-  function open() {
-    box.hidden = false; fab.setAttribute('aria-expanded', 'true');
-    if (!started) { started = true; frame.src = URL_; setTimeout(slow, 15000); }
-    $('button', box).focus();
-  }
-  function close() { box.hidden = true; fab.setAttribute('aria-expanded', 'false'); fab.focus(); }
-  frame.addEventListener('load', function () { if (frame.getAttribute('src')) load.classList.add('done'); });
-  function slow() { var p = $('p', load); if (!load.classList.contains('done')) p.innerHTML = 'Still waking up. Please give it a little more time.'; }
-  fab.addEventListener('click', open);
-  $('button', box).addEventListener('click', close);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) close(); });
-  $$('[data-ai]').forEach(function (b) { b.addEventListener('click', function (e) { e.preventDefault(); open(); }); });
+  var s = document.createElement('script');
+  s.src = URL_.replace(/\/+$/, '') + '/widget.js';
+  s.defer = true;
+  document.body.appendChild(s);
 })();
 
 /* ---- Contact page: prefill the message when arriving from "Request this service" ---- */
